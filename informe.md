@@ -469,13 +469,22 @@ Esa cercanía ayuda a comparar las reglas. Los promedios diarios de GloFAS limit
 
 ## Prompts utilizados
 
-Durante el desarrollo y revisión del laboratorio se utilizó inteligencia artificial como herramienta de apoyo para identificar posibles errores matemáticos, revisar la implementación de los métodos numéricos y evaluar el cumplimiento de los criterios establecidos en la rúbrica.
+Durante el desarrollo del laboratorio se utilizó ChatGPT en Codex (GPT-6) como herramienta de apoyo para la elaboración del borrador inicial de los scripts y del informe, además de la revisión posterior de los cálculos y la redacción.
 
-| N.º | Pregunta e inciso | Herramienta y modelo | Prompt textual | Qué se utilizó de la respuesta | Cómo se verificó |
+Los siguientes registros incluyen propuestas de reconstrucción de los prompts cuyo texto original debe confirmarse.
+
+| N.º | Pregunta e inciso | Herramienta y modelo | Prompt | Qué se utilizó de la respuesta | Cómo se verificó |
 |---|---|---|---|---|---|
-| 1 | P1 a P5 — Revisión general | ChatGPT | Necesito que realices una revisión exhaustiva, objetiva y rigurosa del código correspondiente a un laboratorio universitario, utilizando como principal referencia la pauta de evaluación y el enunciado del trabajo que te proporcionaré. | Revisión del código, desarrollo matemático, estructura del repositorio, documentación y cumplimiento de la rúbrica. | Calificación del laboratorio |
+| 1 | P1 a P5 | ChatGPT en Codex (GPT-6) | Ayúdame a preparar un borrador inicial de los scripts de Python correspondientes al laboratorio, respetando el enunciado e implementando manualmente los métodos numéricos solicitados, sin utilizar bibliotecas que sustituyan los procedimientos matemáticos. | Estructura inicial del código, organización de funciones e implementación de los métodos numéricos. | Mediante la ejecución individual de los scripts y la comparación con las fórmulas del enunciado. |
+| 2 | P1 a P5 | ChatGPT en Codex (GPT-6) | Ayúdame a estructurar un borrador del informe en formato Markdown, incluyendo las fórmulas, el reemplazo de valores, los resultados con cuatro decimales, las unidades y la interpretación de cada inciso. | Organización inicial del informe y presentación del desarrollo matemático. | Mediante la comparación del informe con las instrucciones y los criterios de la rúbrica. |
+| 3 | P1 y P2 | ChatGPT en Codex (GPT-6) | Revisa los cálculos correspondientes a la interpolación de Newton, Vandermonde y Lagrange. Comprueba los coeficientes, las diferencias divididas, los errores de interpolación y la determinación del caudal máximo. | Observaciones sobre los procedimientos de interpolación y sus resultados. | Mediante la sustitución de valores en los polinomios y la comparación con los resultados de los scripts. |
+| 4 | P3, P4 y P5 | ChatGPT en Codex (GPT-6) | Revisa los cálculos de diferenciación e integración numérica, verificando las fórmulas de tres puntos, las reglas de Newton-Cotes y las conversiones de unidades utilizadas en el cálculo de volúmenes. | Revisión de las fórmulas, resultados numéricos y conversiones de unidades. | Mediante la comparación de los resultados del código con los procedimientos matemáticos desarrollados en el informe. |
+| 5 | Revisión general | ChatGPT en Codex (GPT-6) | Revisa la redacción del informe, identificando errores ortográficos, problemas de coherencia y explicaciones poco claras. Mantén los resultados matemáticos y mejora la presentación de las interpretaciones. | Sugerencias de redacción, claridad y organización del contenido. | Mediante la lectura y revisión del informe, comprobando que se mantuviera el significado matemático de las respuestas. |
+| 6 | Revisión final | ChatGPT (modelo por confirmar) | Necesito que realices una revisión exhaustiva, objetiva y rigurosa del código correspondiente a un laboratorio universitario, utilizando como principal referencia la pauta de evaluación y el enunciado del trabajo que te proporcionaré. | Identificación de posibles errores, revisión del código y evaluación del cumplimiento de la rúbrica. | Mediante la revisión de las observaciones y su contraste con los requisitos del laboratorio. |
 
-### Uso responsable de la inteligencia artificial
+### Uso ético y responsable de la inteligencia artificial
 
-La inteligencia artificial se empleó como herramienta complementaria de revisión.
+La inteligencia artificial se utilizó como herramienta complementaria de apoyo durante la elaboración inicial y la revisión posterior del laboratorio. Sus sugerencias no sustituyen la comprensión de los métodos numéricos ni la responsabilidad de los integrantes sobre los resultados presentados.
+
+Una de las principales limitaciones identificadas es que la IA puede proporcionar resultados aparentemente correctos que contengan errores de redondeo, interpretación o conversión de unidades. Por esta razón, resulta necesario contrastar sus respuestas con las fórmulas estudiadas en clases, los datos originales y la ejecución de los scripts de Python.
 
